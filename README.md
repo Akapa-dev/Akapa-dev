@@ -1,16 +1,20 @@
-## Hi there 👋
+# Привет, я Мадияр 👋
 
-<!--
-**Akapa-dev/Akapa-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Обо мне
+Я студент IT-направления из Казахстана.
+Изучаю Python, C# и веб-разработку.
+Интересуюсь созданием приложений и автоматизацией.
 
-Here are some ideas to get you started:
+## Навыки
+- Python, PyQt, Telebot, FastAPI
+- C# и ООП
+- PostgreSQL
+- HTML, CSS
+- Git и GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Проекты
+- [Сайт-портфолио](https://akapa-dev.github.io/)
+- [Исходный код портфолио](https://github.com/Akapa-dev/Akapa-dev.github.io)
+
+## Контакты
+- [GitHub](https://github.com/Akapa-dev)
